@@ -2,16 +2,8 @@
 
 Next.js, React and TypeScript frontend for reviewing client requests, tracing evidence and comparing scope revisions.
 
-## Run locally
-
-Use Node.js 20.9 or later. From this folder run:
-
-```sh
-npm ci
-npm run dev
-```
-
-Open http://localhost:3000. Run `npm run build` to verify the production build. To produce an offline HTML demo from the same components, run `npm run demo`.
+## Live Demo
+[Open BriefReady Spacetime](https://brief-ready-spacetime-react.vercel.app)
 
 ## Demo
 
